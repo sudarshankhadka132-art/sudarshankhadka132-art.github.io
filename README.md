@@ -1,6 +1,27 @@
 # Sudarshan Khadka — Personal Website
 
-A quiet, typographic, **multi-page** personal site (inspired by mrinanksharma.net / nabeelqu.co): a top nav, each section its own page, one narrow column, all sans, minimal chrome. Built to double as a job-search site — the Work page ("Output from a Cubicle") is substantive, and there's a résumé link + an "open to work" signal.
+A quiet, typographic, **multi-page** personal site (inspired by mrinanksharma.net / nabeelqu.co): a top nav, each section its own page, one narrow column, all sans, minimal chrome. Built to double as a job-search site — the Work page is substantive, and there's a résumé link + an "open to work" signal.
+
+## 🌐 Live site
+
+**https://sudarshankhadka132-art.github.io/** — hosted free on GitHub Pages, auto-deployed from the `main` branch.
+
+## ✏️ How to update it (once live) — the easy way
+
+Everything you'd change lives in **`js/content.js`**. To edit it without any tools:
+
+1. Go to the repo on **github.com** → open `js/content.js`.
+2. Click the **pencil** (Edit) icon, make your change.
+3. Click **Commit changes** (keep the defaults).
+4. Wait ~1–2 minutes — GitHub rebuilds and your change is live.
+
+That's it — no terminal, no local files. (Prefer working locally? Edit the files on your Mac and run `git push`; it deploys the same way.)
+
+### Preview changes locally before publishing
+Run the included no-cache dev server, then open http://localhost:4173 :
+```
+python3 serve.py
+```
 
 ## Pages
 
