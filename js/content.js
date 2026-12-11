@@ -72,7 +72,7 @@ const CONTENT = {
   ],
 
   // Shown once at the bottom of the work page (applies to all chapters).
-  workOutro: "For exact figures on what I achieved at Dapi and Beehive, please refer to [my résumé](SudarshanKhadka_Resume_2025.pdf).",
+  workOutro: "For exact figures on what I achieved at Dapi and Beehive, please refer to [my résumé](SudarshanKhadka_Resume_Latest.pdf).",
 
   /* Parked for reference while writing the Beehive story (from the old résumé):
        - Launched an LLM-based AI sales agent for cold outreach — qualifying prospects in minutes instead of weeks.
@@ -190,7 +190,7 @@ const CONTENT = {
     { label: "X",        icon: "x",        value: "@apieceofsushie",         href: "https://x.com/apieceofsushie" },
     { label: "Substack", icon: "substack", value: "The Beautiful Minds Lab", href: "https://beautifulmindslab.substack.com" },
   ],
-  resume: { label: "Résumé (PDF)", href: "SudarshanKhadka_Resume_2025.pdf" },
+  resume: { label: "Résumé (PDF)", href: "SudarshanKhadka_Resume_Latest.pdf" },
 
   /* — philoSuphy  (hidden page — not in nav; reached from the home "principles" link) --
      Each item can be { title, body } OR a plain "string". Prose supports [label](url). */

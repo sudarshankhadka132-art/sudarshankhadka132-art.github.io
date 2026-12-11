@@ -52,7 +52,7 @@ Drop a portrait at **`assets/images/portrait.jpg`** (that exact path). Until it'
 
 ## Résumé
 
-`resume.href` points at `SudarshanKhadka_Resume_2025.pdf` in the project root. Replace that file (keep the name) or update the field.
+`resume.href` points at `SudarshanKhadka_Resume_Latest.pdf` in the project root. Replace that file (keep the name) or update the field.
 
 ## Running locally
 
